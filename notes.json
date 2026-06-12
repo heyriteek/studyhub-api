@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "📚 GK & Current Affairs Notes (PDF)",
+    "subtitle": "Complete Current Affairs 2026",
+    "category": "GK",
+    "fileUrl": "https://your-pdf-link-here.com/gk.pdf"
+  },
+  {
+    "id": 2,
+    "title": "⚡ Class 12 Physics Notes",
+    "subtitle": "Chapter 1: Electric Charges & Fields",
+    "category": "Class 12",
+    "fileUrl": "https://your-pdf-link-here.com/physics1.pdf"
+  }
+]
